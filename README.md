@@ -16,6 +16,7 @@
 
 
  </div>
+ 
  <hr/>
  
 <div align="center"> 
@@ -59,7 +60,7 @@
 ![GitHub Streak](https://streak-stats.demolab.com?user=OmDhavale&theme=great-gatsby&hide_border=true&bg_color=000000)
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OmDhavale&show_icons=true&theme=great-gatsby&hide_border=true&bg_color=000000)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OmDhavale&layout=compact&theme=great-gatsby&hide_border=true&bg_color=000000)
-
+[![An image of @omdhavale's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/omdhavale)](https://holopin.io/@omdhavale)
 </div>
 <hr/>
 

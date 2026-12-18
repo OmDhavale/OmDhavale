@@ -178,9 +178,9 @@ Financial ratio analysis and insights.
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=OmDhavale&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<!-- <img src="https://streak-stats.demolab.com?user=OmDhavale&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" /> -->
 
-<br/><br/>
+<br/><br/> 
 
 <a href="https://holopin.io/@omdhavale">
   <img src="https://holopin.me/omdhavale" alt="Holopin badges" />
@@ -196,10 +196,12 @@ Financial ratio analysis and insights.
 <h2 align="center">🐍 My Contributions</h2>
 
 <div align="center">
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/OmDhavale/OmDhavale/output/github-contribution-grid-snake-dark.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmDhavale/OmDhavale/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmDhavale/OmDhavale/output/github-contribution-grid-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/OmDhavale/OmDhavale/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
-
-<br/>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
 <div align="center">

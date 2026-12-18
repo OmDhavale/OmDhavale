@@ -104,7 +104,7 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 </p>
-<p align="center"><a href="YOUR_BIZFOLIO_REPO">📂 Repo</a> &nbsp;•&nbsp; <a href="YOUR_BIZFOLIO_DEMO">🔗 Live Demo</a></p>
+<p align="center"><a href="https://github.com/OmDhavale/BizFolio-Artist-Fin-Manager.git">📂 Repo</a> &nbsp;•&nbsp; <a href="https://bizfolio.netlify.app/">🔗 Live Demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3 align="center">🛡️ ClickGuard</h3>
@@ -133,7 +133,7 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 </p>
-<p align="center"><a href="YOUR_SHOPSPHERE_REPO">📂 Repo</a> &nbsp;•&nbsp; <a href="YOUR_SHOPSPHERE_DEMO">🔗 Live Demo</a></p>
+<p align="center"><a href="https://github.com/OmDhavale/ShopSphere.git">📂 Repo</a> &nbsp;•&nbsp; <a href="https://shopsphereprod.netlify.app/">🔗 Live Demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3 align="center">📍 MarkIn</h3>
@@ -144,7 +144,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Tech-Stack-007FFF?style=flat-square" />
 </p>
-<p align="center"><a href="YOUR_MARKIN_REPO">📂 Repo</a> &nbsp;•&nbsp; <a href="YOUR_MARKIN_DEMO">🔗 Live Demo</a></p>
+<p align="center"><a href="https://github.com/OmDhavale/ai-ds-product-dev.git">📂 Repo</a> &nbsp;•&nbsp; <a href="https://markin-attendance-app.netlify.app/">🔗 Live Demo</a></p>
 </td>
 </tr>
 </table>
@@ -160,7 +160,7 @@ Financial ratio analysis and insights.
 
 <img src="https://img.shields.io/badge/Tech-Stack-007FFF?style=flat-square" />
 
-<a href="YOUR_SFR_REPO">📂 Repo</a> &nbsp;•&nbsp; <a href="YOUR_SFR_DEMO">🔗 Live Demo</a>
+<a href="YOUR_SFR_REPO">📂 Repo</a> &nbsp;•&nbsp; <a href="https://ai-ds-product-dev.vercel.app/login">🔗 Live Demo</a>
 
 </div>
 
